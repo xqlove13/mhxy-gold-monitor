@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20 14:07:44",
- "total_snapshots": 3084,
- "real_snapshots": 2990,
+ "updated_at": "2026-12-20 20:01:46",
+ "total_snapshots": 3111,
+ "real_snapshots": 3017,
  "market": {
   "old_avg_price": 199.17,
   "avg_change_1d": -0.16,
@@ -453,6 +453,10 @@
    {
     "ts": "2026-12-20 14:07:43",
     "old_avg": 199.17
+   },
+   {
+    "ts": "2026-12-20 20:01:46",
+    "old_avg": 199.17
    }
   ],
   "extremes": {
@@ -797,192 +801,192 @@
   },
   "hour_dev": {
    "0": {
-    "avg": 0.08,
-    "min": -22.96,
-    "max": 7.31,
+    "avg": 0.12,
+    "min": -22.75,
+    "max": 7.4,
     "count": 135
    },
    "1": {
-    "avg": 1.32,
-    "min": -0.97,
-    "max": 10.67,
+    "avg": 1.36,
+    "min": -0.95,
+    "max": 10.96,
     "count": 81
    },
    "2": {
-    "avg": -0.23,
-    "min": -28.94,
-    "max": 13.97,
+    "avg": -0.19,
+    "min": -28.75,
+    "max": 14.27,
     "count": 189
    },
    "3": {
-    "avg": -0.53,
-    "min": -30.23,
-    "max": 5.35,
+    "avg": -0.49,
+    "min": -30.04,
+    "max": 5.63,
     "count": 162
    },
    "4": {
-    "avg": 1.04,
-    "min": -1.89,
-    "max": 11.68,
+    "avg": 1.08,
+    "min": -1.86,
+    "max": 11.97,
     "count": 162
    },
    "5": {
-    "avg": 0.91,
+    "avg": 0.95,
     "min": -4.48,
-    "max": 14.7,
+    "max": 15.0,
     "count": 162
    },
    "6": {
-    "avg": 0.23,
-    "min": -28.94,
-    "max": 13.75,
+    "avg": 0.27,
+    "min": -28.75,
+    "max": 14.05,
     "count": 162
    },
    "7": {
-    "avg": -0.85,
-    "min": -30.23,
-    "max": 15.76,
+    "avg": -0.81,
+    "min": -30.04,
+    "max": 16.07,
     "count": 189
    },
    "8": {
-    "avg": -0.41,
-    "min": -28.94,
-    "max": 11.68,
+    "avg": -0.37,
+    "min": -28.75,
+    "max": 11.97,
     "count": 162
    },
    "9": {
-    "avg": 0.57,
-    "min": -19.54,
-    "max": 10.78,
+    "avg": 0.61,
+    "min": -19.33,
+    "max": 11.08,
     "count": 162
    },
    "10": {
-    "avg": -0.33,
-    "min": -30.23,
-    "max": 13.97,
+    "avg": -0.29,
+    "min": -30.04,
+    "max": 14.27,
     "count": 216
    },
    "11": {
-    "avg": 0.59,
-    "min": -1.89,
-    "max": 9.82,
+    "avg": 0.63,
+    "min": -1.86,
+    "max": 9.92,
     "count": 27
    },
    "12": {
-    "avg": 0.76,
+    "avg": 0.8,
     "min": -4.48,
-    "max": 15.76,
+    "max": 16.07,
     "count": 108
    },
    "13": {
-    "avg": -0.28,
-    "min": -21.45,
-    "max": 5.35,
+    "avg": -0.24,
+    "min": -21.24,
+    "max": 5.63,
     "count": 74
    },
    "14": {
-    "avg": 0.42,
-    "min": -29.33,
-    "max": 13.97,
+    "avg": 0.46,
+    "min": -29.15,
+    "max": 14.27,
     "count": 189
    },
    "15": {
-    "avg": -1.98,
-    "min": -25.75,
-    "max": 10.78,
+    "avg": -1.94,
+    "min": -25.56,
+    "max": 11.08,
     "count": 81
    },
    "16": {
-    "avg": -2.26,
-    "min": -30.23,
-    "max": 10.67,
+    "avg": -2.22,
+    "min": -30.04,
+    "max": 10.96,
     "count": 81
    },
    "17": {
-    "avg": 0.23,
-    "min": -19.54,
-    "max": 7.52,
+    "avg": 0.27,
+    "min": -19.33,
+    "max": 7.62,
     "count": 108
    },
    "18": {
-    "avg": 1.04,
-    "min": -0.33,
-    "max": 9.94,
+    "avg": 1.08,
+    "min": -0.3,
+    "max": 10.23,
     "count": 27
    },
    "19": {
-    "avg": 0.91,
-    "min": -1.68,
-    "max": 9.05,
+    "avg": 0.95,
+    "min": -1.58,
+    "max": 9.34,
     "count": 81
    },
    "20": {
-    "avg": 1.0,
-    "min": -3.26,
-    "max": 14.7,
-    "count": 135
+    "avg": 0.14,
+    "min": -29.15,
+    "max": 15.0,
+    "count": 162
    },
    "21": {
-    "avg": 0.65,
-    "min": -2.07,
-    "max": 13.75,
+    "avg": 0.69,
+    "min": -2.04,
+    "max": 14.05,
     "count": 27
    },
    "22": {
-    "avg": -2.19,
-    "min": -30.23,
-    "max": 15.76,
+    "avg": -2.15,
+    "min": -30.04,
+    "max": 16.07,
     "count": 162
    },
    "23": {
-    "avg": 1.22,
-    "min": -0.82,
-    "max": 10.78,
+    "avg": 1.26,
+    "min": -0.81,
+    "max": 11.08,
     "count": 108
    }
   },
   "dow_dev": {
    "1": {
-    "avg": 0.4,
-    "min": -21.45,
-    "max": 10.78,
+    "avg": 0.44,
+    "min": -21.24,
+    "max": 11.08,
     "count": 297
    },
    "2": {
-    "avg": 0.36,
-    "min": -21.45,
-    "max": 13.97,
+    "avg": 0.4,
+    "min": -21.24,
+    "max": 14.27,
     "count": 189
    },
    "3": {
-    "avg": 0.01,
-    "min": -23.91,
-    "max": 14.7,
+    "avg": 0.05,
+    "min": -23.71,
+    "max": 15.0,
     "count": 243
    },
    "4": {
-    "avg": -0.74,
-    "min": -25.75,
-    "max": 14.7,
+    "avg": -0.7,
+    "min": -25.56,
+    "max": 15.0,
     "count": 297
    },
    "5": {
-    "avg": -1.21,
-    "min": -30.23,
-    "max": 15.76,
+    "avg": -1.17,
+    "min": -30.04,
+    "max": 16.07,
     "count": 297
    },
    "6": {
-    "avg": -0.03,
-    "min": -30.23,
-    "max": 15.76,
+    "avg": 0.01,
+    "min": -30.04,
+    "max": 16.07,
     "count": 668
    },
    "7": {
-    "avg": 0.41,
-    "min": -29.33,
-    "max": 11.68,
-    "count": 999
+    "avg": 0.32,
+    "min": -29.15,
+    "max": 11.97,
+    "count": 1026
    }
   },
   "top_movers": [
@@ -1020,9 +1024,9 @@
    "price": 204.0,
    "change_1d": 0.0,
    "change_7d": -1.8,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 2.84,
+    "std": 2.87,
     "daily_range_avg": 1.08,
     "high": 211.99,
     "low": 203.7
@@ -1403,10 +1407,10 @@
      "count": 3
     },
     "20": {
-     "avg": 210.56,
-     "min": 209.1,
+     "avg": 209.46,
+     "min": 204.0,
      "max": 211.99,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 210.6,
@@ -1465,10 +1469,10 @@
      "count": 25
     },
     "7": {
-     "avg": 210.24,
+     "avg": 210.08,
      "min": 204.0,
      "max": 211.99,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -2046,6 +2050,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 204.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 204.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -2055,9 +2064,9 @@
    "price": 201.9,
    "change_1d": -2.1,
    "change_7d": -2.1,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 1.76,
+    "std": 1.79,
     "daily_range_avg": 1.46,
     "high": 207.9,
     "low": 198.0
@@ -2440,10 +2449,10 @@
      "count": 3
     },
     "20": {
-     "avg": 206.49,
-     "min": 205.8,
+     "avg": 205.73,
+     "min": 201.9,
      "max": 207.0,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 206.1,
@@ -2502,10 +2511,10 @@
      "count": 25
     },
     "7": {
-     "avg": 206.05,
+     "avg": 205.95,
      "min": 201.9,
      "max": 207.0,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -3083,6 +3092,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 201.9,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 201.9,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -3092,9 +3106,9 @@
    "price": 201.0,
    "change_1d": -0.6,
    "change_7d": -4.8,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 4.8,
+    "std": 4.86,
     "daily_range_avg": 1.03,
     "high": 215.51,
     "low": 201.0
@@ -3475,10 +3489,10 @@
      "count": 3
     },
     "20": {
-     "avg": 211.44,
-     "min": 208.8,
+     "avg": 209.7,
+     "min": 201.0,
      "max": 214.81,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 208.8,
@@ -3537,10 +3551,10 @@
      "count": 25
     },
     "7": {
-     "avg": 211.87,
+     "avg": 211.59,
      "min": 201.0,
      "max": 215.51,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -4118,6 +4132,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 201.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 201.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -4127,9 +4146,9 @@
    "price": 201.0,
    "change_1d": 1.2,
    "change_7d": -1.79,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 4.06,
+    "std": 4.09,
     "daily_range_avg": 0.8,
     "high": 210.38,
     "low": 197.4
@@ -4510,10 +4529,10 @@
      "count": 3
     },
     "20": {
-     "avg": 209.37,
-     "min": 207.9,
+     "avg": 207.98,
+     "min": 201.0,
      "max": 210.38,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 208.5,
@@ -4572,10 +4591,10 @@
      "count": 25
     },
     "7": {
-     "avg": 208.64,
+     "avg": 208.43,
      "min": 199.8,
      "max": 210.38,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -5153,6 +5172,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 201.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 201.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -5162,9 +5186,9 @@
    "price": 200.1,
    "change_1d": -0.3,
    "change_7d": -3.9,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.66,
+    "std": 3.72,
     "daily_range_avg": 0.83,
     "high": 211.96,
     "low": 200.1
@@ -5543,10 +5567,10 @@
      "count": 3
     },
     "20": {
-     "avg": 209.7,
-     "min": 207.0,
+     "avg": 208.1,
+     "min": 200.1,
      "max": 211.96,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 207.9,
@@ -5605,10 +5629,10 @@
      "count": 25
     },
     "7": {
-     "avg": 209.6,
+     "avg": 209.35,
      "min": 200.1,
      "max": 211.96,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -6186,6 +6210,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 200.1,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 200.1,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -6195,9 +6224,9 @@
    "price": 199.5,
    "change_1d": 0.0,
    "change_7d": -1.5,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 2.16,
+    "std": 2.18,
     "daily_range_avg": 0.88,
     "high": 206.36,
     "low": 197.1
@@ -6577,10 +6606,10 @@
      "count": 3
     },
     "20": {
-     "avg": 203.24,
+     "avg": 202.62,
      "min": 197.1,
      "max": 205.26,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 202.5,
@@ -6639,10 +6668,10 @@
      "count": 25
     },
     "7": {
-     "avg": 204.11,
+     "avg": 203.99,
      "min": 199.5,
      "max": 206.36,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -7220,6 +7249,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 199.5,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 199.5,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -7229,9 +7263,9 @@
    "price": 198.9,
    "change_1d": 0.0,
    "change_7d": 0.0,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.03,
+    "std": 3.04,
     "daily_range_avg": 0.67,
     "high": 206.71,
     "low": 197.1
@@ -7614,10 +7648,10 @@
      "count": 3
     },
     "20": {
-     "avg": 204.18,
-     "min": 201.0,
+     "avg": 203.3,
+     "min": 198.9,
      "max": 206.71,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 201.9,
@@ -7676,10 +7710,10 @@
      "count": 25
     },
     "7": {
-     "avg": 204.66,
+     "avg": 204.51,
      "min": 198.9,
      "max": 206.71,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -8257,6 +8291,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 198.9,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 198.9,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -8266,9 +8305,9 @@
    "price": 198.3,
    "change_1d": -0.6,
    "change_7d": 0.3,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 2.36,
+    "std": 2.38,
     "daily_range_avg": 0.75,
     "high": 205.8,
     "low": 197.1
@@ -8651,10 +8690,10 @@
      "count": 3
     },
     "20": {
-     "avg": 203.25,
-     "min": 201.0,
+     "avg": 202.42,
+     "min": 198.3,
      "max": 204.9,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 201.9,
@@ -8713,10 +8752,10 @@
      "count": 25
     },
     "7": {
-     "avg": 202.62,
+     "avg": 202.5,
      "min": 198.0,
      "max": 205.32,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -9294,6 +9333,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 198.3,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 198.3,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -9303,9 +9347,9 @@
    "price": 197.1,
    "change_1d": -1.5,
    "change_7d": -1.8,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 4.47,
+    "std": 4.5,
     "daily_range_avg": 1.24,
     "high": 210.27,
     "low": 196.2
@@ -9689,10 +9733,10 @@
      "count": 3
     },
     "20": {
-     "avg": 205.81,
-     "min": 201.0,
+     "avg": 204.36,
+     "min": 197.1,
      "max": 209.27,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 200.1,
@@ -9751,10 +9795,10 @@
      "count": 25
     },
     "7": {
-     "avg": 206.38,
+     "avg": 206.14,
      "min": 196.8,
      "max": 210.27,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -10332,6 +10376,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 197.1,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 197.1,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -10341,9 +10390,9 @@
    "price": 194.09,
    "change_1d": 4.19,
    "change_7d": -4.21,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.67,
+    "std": 3.71,
     "daily_range_avg": 1.35,
     "high": 204.75,
     "low": 189.9
@@ -10724,10 +10773,10 @@
      "count": 3
     },
     "20": {
-     "avg": 202.08,
-     "min": 198.6,
+     "avg": 200.75,
+     "min": 194.09,
      "max": 204.75,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 201.6,
@@ -10786,10 +10835,10 @@
      "count": 25
     },
     "7": {
-     "avg": 202.12,
+     "avg": 201.91,
      "min": 189.9,
      "max": 204.75,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -11367,6 +11416,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 194.09,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 194.09,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -11376,9 +11430,9 @@
    "price": 204.9,
    "change_1d": -1.5,
    "change_7d": -2.1,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 1.48,
+    "std": 1.5,
     "daily_range_avg": 0.72,
     "high": 210.0,
     "low": 204.9
@@ -11762,10 +11816,10 @@
      "count": 3
     },
     "20": {
-     "avg": 207.51,
+     "avg": 207.07,
      "min": 204.9,
      "max": 209.02,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 206.1,
@@ -11824,10 +11878,10 @@
      "count": 25
     },
     "7": {
-     "avg": 208.34,
+     "avg": 208.25,
      "min": 204.9,
      "max": 209.1,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -12405,6 +12459,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 204.9,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 204.9,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -12414,7 +12473,7 @@
    "price": 204.0,
    "change_1d": 0.0,
    "change_7d": -0.9,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
     "std": 1.21,
     "daily_range_avg": 1.02,
@@ -12799,10 +12858,10 @@
      "count": 3
     },
     "20": {
-     "avg": 204.96,
+     "avg": 204.8,
      "min": 204.0,
      "max": 206.11,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 204.6,
@@ -12861,10 +12920,10 @@
      "count": 24
     },
     "7": {
-     "avg": 205.47,
+     "avg": 205.43,
      "min": 203.7,
      "max": 206.11,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -13427,6 +13486,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 204.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 204.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -13436,7 +13500,7 @@
    "price": 203.4,
    "change_1d": -1.2,
    "change_7d": -1.2,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
     "std": 2.05,
     "daily_range_avg": 1.48,
@@ -13819,10 +13883,10 @@
      "count": 3
     },
     "20": {
-     "avg": 205.12,
+     "avg": 204.84,
      "min": 202.5,
      "max": 206.1,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 204.0,
@@ -13881,10 +13945,10 @@
      "count": 25
     },
     "7": {
-     "avg": 204.88,
+     "avg": 204.84,
      "min": 195.6,
      "max": 206.1,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -14462,6 +14526,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 203.4,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 203.4,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -14471,9 +14540,9 @@
    "price": 200.4,
    "change_1d": 0.0,
    "change_7d": -2.7,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.06,
+    "std": 3.1,
     "daily_range_avg": 0.96,
     "high": 211.49,
     "low": 200.1
@@ -14852,10 +14921,10 @@
      "count": 3
     },
     "20": {
-     "avg": 208.41,
-     "min": 207.09,
+     "avg": 207.08,
+     "min": 200.4,
      "max": 211.49,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 208.8,
@@ -14914,10 +14983,10 @@
      "count": 25
     },
     "7": {
-     "avg": 206.56,
+     "avg": 206.4,
      "min": 200.4,
      "max": 211.49,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -15495,6 +15564,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 200.4,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 200.4,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -15504,9 +15578,9 @@
    "price": 200.1,
    "change_1d": -0.6,
    "change_7d": -2.4,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.74,
+    "std": 3.78,
     "daily_range_avg": 0.85,
     "high": 210.3,
     "low": 200.1
@@ -15888,10 +15962,10 @@
      "count": 3
     },
     "20": {
-     "avg": 207.6,
-     "min": 202.5,
+     "avg": 206.35,
+     "min": 200.1,
      "max": 210.29,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 205.5,
@@ -15950,10 +16024,10 @@
      "count": 25
     },
     "7": {
-     "avg": 208.08,
+     "avg": 207.87,
      "min": 200.1,
      "max": 210.29,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -16531,6 +16605,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 200.1,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 200.1,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -16540,7 +16619,7 @@
    "price": 200.1,
    "change_1d": 2.1,
    "change_7d": 0.3,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
     "std": 3.34,
     "daily_range_avg": 0.93,
@@ -16922,10 +17001,10 @@
      "count": 3
     },
     "20": {
-     "avg": 204.48,
+     "avg": 203.75,
      "min": 200.1,
      "max": 206.26,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 204.0,
@@ -16984,10 +17063,10 @@
      "count": 24
     },
     "7": {
-     "avg": 204.6,
+     "avg": 204.48,
      "min": 198.0,
      "max": 206.26,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -17550,6 +17629,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 200.1,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 200.1,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -17559,9 +17643,9 @@
    "price": 195.0,
    "change_1d": -0.9,
    "change_7d": -1.8,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 2.4,
+    "std": 2.43,
     "daily_range_avg": 0.97,
     "high": 203.02,
     "low": 191.7
@@ -17943,10 +18027,10 @@
      "count": 3
     },
     "20": {
-     "avg": 200.65,
-     "min": 198.9,
+     "avg": 199.71,
+     "min": 195.0,
      "max": 201.92,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 199.8,
@@ -18005,10 +18089,10 @@
      "count": 25
     },
     "7": {
-     "avg": 200.59,
+     "avg": 200.44,
      "min": 195.0,
      "max": 203.02,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -18586,6 +18670,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 195.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 195.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -18595,9 +18684,9 @@
    "price": 194.7,
    "change_1d": -0.3,
    "change_7d": -3.6,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 4.05,
+    "std": 4.08,
     "daily_range_avg": 0.88,
     "high": 206.1,
     "low": 194.09
@@ -18980,10 +19069,10 @@
      "count": 3
     },
     "20": {
-     "avg": 201.25,
-     "min": 197.1,
+     "avg": 200.16,
+     "min": 194.7,
      "max": 205.37,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 198.9,
@@ -19042,10 +19131,10 @@
      "count": 25
     },
     "7": {
-     "avg": 202.87,
+     "avg": 202.65,
      "min": 194.7,
      "max": 205.37,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -19623,6 +19712,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 194.7,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 194.7,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -19632,9 +19726,9 @@
    "price": 193.8,
    "change_1d": -0.29,
    "change_7d": -5.1,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
-    "std": 4.41,
+    "std": 4.5,
     "daily_range_avg": 0.99,
     "high": 207.9,
     "low": 193.8
@@ -20015,10 +20109,10 @@
      "count": 3
     },
     "20": {
-     "avg": 206.01,
-     "min": 201.6,
+     "avg": 203.98,
+     "min": 193.8,
      "max": 207.68,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 201.9,
@@ -20077,10 +20171,10 @@
      "count": 24
     },
     "7": {
-     "avg": 205.15,
+     "avg": 204.85,
      "min": 193.8,
      "max": 207.68,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -20643,6 +20737,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 193.8,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 193.8,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -20652,9 +20751,9 @@
    "price": 191.1,
    "change_1d": -0.9,
    "change_7d": -1.8,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.19,
+    "std": 3.21,
     "daily_range_avg": 1.17,
     "high": 200.1,
     "low": 189.9
@@ -21033,10 +21132,10 @@
      "count": 3
     },
     "20": {
-     "avg": 195.62,
+     "avg": 194.86,
      "min": 189.9,
      "max": 198.6,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 194.4,
@@ -21095,10 +21194,10 @@
      "count": 25
     },
     "7": {
-     "avg": 197.13,
+     "avg": 196.98,
      "min": 191.1,
      "max": 199.24,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -21676,6 +21775,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 191.1,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 191.1,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -21685,9 +21789,9 @@
    "price": 378.9,
    "change_1d": -2.1,
    "change_7d": -59.1,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
-    "std": 78.08,
+    "std": 79.13,
     "daily_range_avg": 12.19,
     "high": 620.7,
     "low": 374.1
@@ -22068,10 +22172,10 @@
      "count": 3
     },
     "20": {
-     "avg": 584.09,
-     "min": 564.87,
+     "avg": 549.89,
+     "min": 378.9,
      "max": 614.99,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 609.9,
@@ -22130,10 +22234,10 @@
      "count": 24
     },
     "7": {
-     "avg": 542.63,
+     "avg": 538.32,
      "min": 378.9,
      "max": 598.8,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -22696,6 +22800,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 378.9,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 378.9,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -22705,9 +22814,9 @@
    "price": 368.1,
    "change_1d": -14.4,
    "change_7d": -34.5,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
-    "std": 8.39,
+    "std": 8.86,
     "daily_range_avg": 4.96,
     "high": 420.0,
     "low": 368.1
@@ -23087,10 +23196,10 @@
      "count": 3
     },
     "20": {
-     "avg": 406.67,
-     "min": 397.62,
+     "avg": 400.24,
+     "min": 368.1,
      "max": 420.0,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 405.0,
@@ -23149,10 +23258,10 @@
      "count": 24
     },
     "7": {
-     "avg": 397.08,
+     "avg": 396.32,
      "min": 368.1,
      "max": 405.9,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -23715,6 +23824,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 368.1,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 368.1,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -23724,9 +23838,9 @@
    "price": 363.0,
    "change_1d": -6.0,
    "change_7d": -36.0,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
-    "std": 19.14,
+    "std": 19.46,
     "daily_range_avg": 5.63,
     "high": 444.3,
     "low": 363.0
@@ -24108,10 +24222,10 @@
      "count": 3
     },
     "20": {
-     "avg": 415.63,
-     "min": 407.29,
+     "avg": 406.86,
+     "min": 363.0,
      "max": 429.6,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 413.1,
@@ -24170,10 +24284,10 @@
      "count": 24
     },
     "7": {
-     "avg": 405.34,
+     "avg": 404.22,
      "min": 363.0,
      "max": 429.6,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -24736,6 +24850,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 363.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 363.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -24745,9 +24864,9 @@
    "price": 305.99,
    "change_1d": 1.49,
    "change_7d": -21.91,
-   "sample_count": 110,
+   "sample_count": 111,
    "volatility": {
-    "std": 18.06,
+    "std": 18.23,
     "daily_range_avg": 4.8,
     "high": 364.8,
     "low": 303.9
@@ -25131,10 +25250,10 @@
      "count": 3
     },
     "20": {
-     "avg": 349.36,
-     "min": 335.96,
+     "avg": 342.13,
+     "min": 305.99,
      "max": 360.0,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 363.9,
@@ -25193,10 +25312,10 @@
      "count": 24
     },
     "7": {
-     "avg": 336.03,
+     "avg": 335.24,
      "min": 304.5,
      "max": 364.8,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -25759,6 +25878,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 305.99,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 305.99,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -25768,9 +25892,9 @@
    "price": 207.6,
    "change_1d": -0.3,
    "change_7d": -3.3,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.62,
+    "std": 3.7,
     "daily_range_avg": 1.06,
     "high": 219.0,
     "low": 206.4
@@ -26150,10 +26274,10 @@
      "count": 3
     },
     "20": {
-     "avg": 218.38,
-     "min": 218.1,
+     "avg": 216.58,
+     "min": 207.6,
      "max": 218.5,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 218.1,
@@ -26212,10 +26336,10 @@
      "count": 25
     },
     "7": {
-     "avg": 216.85,
+     "avg": 216.61,
      "min": 207.6,
      "max": 218.7,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -26793,6 +26917,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 207.6,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 207.6,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -26802,9 +26931,9 @@
    "price": 207.0,
    "change_1d": -2.1,
    "change_7d": -3.0,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 3.38,
+    "std": 3.4,
     "daily_range_avg": 1.18,
     "high": 216.0,
     "low": 205.8
@@ -27185,10 +27314,10 @@
      "count": 3
     },
     "20": {
-     "avg": 213.6,
-     "min": 210.0,
+     "avg": 212.5,
+     "min": 207.0,
      "max": 215.54,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 210.0,
@@ -27247,10 +27376,10 @@
      "count": 25
     },
     "7": {
-     "avg": 214.07,
+     "avg": 213.88,
      "min": 207.0,
      "max": 215.64,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -27828,6 +27957,11 @@
      "ts": "2026-12-20 14:07:43",
      "price": 207.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 207.0,
+     "source": "3jiebanzhuan"
     }
    ]
   },
@@ -27837,9 +27971,9 @@
    "price": 198.0,
    "change_1d": -0.9,
    "change_7d": 0.0,
-   "sample_count": 111,
+   "sample_count": 112,
    "volatility": {
-    "std": 4.23,
+    "std": 4.28,
     "daily_range_avg": 0.8,
     "high": 210.25,
     "low": 198.0
@@ -28223,10 +28357,10 @@
      "count": 3
     },
     "20": {
-     "avg": 207.7,
-     "min": 203.1,
+     "avg": 206.08,
+     "min": 198.0,
      "max": 209.35,
-     "count": 5
+     "count": 6
     },
     "21": {
      "avg": 204.9,
@@ -28285,10 +28419,10 @@
      "count": 25
     },
     "7": {
-     "avg": 207.31,
+     "avg": 207.06,
      "min": 198.0,
      "max": 210.25,
-     "count": 37
+     "count": 38
     }
    },
    "history": [
@@ -28866,16 +29000,21 @@
      "ts": "2026-12-20 14:07:43",
      "price": 198.0,
      "source": "3jiebanzhuan"
+    },
+    {
+     "ts": "2026-12-20 20:01:46",
+     "price": 198.0,
+     "source": "3jiebanzhuan"
     }
    ]
   }
  ],
  "insights": {
   "note": "时段结论至少需要 3~7 天持续采集才稳定",
-  "price_peak_hour": "全市场 01:00 前后相对最高（+1.32%）",
-  "price_trough_hour": "全市场 16:00 前后相对最低（-2.26%）",
-  "price_peak_dow": "周日 相对最高（+0.41%）",
-  "price_trough_dow": "周五 相对最低（-1.21%）",
+  "price_peak_hour": "全市场 01:00 前后相对最高（+1.36%）",
+  "price_trough_hour": "全市场 16:00 前后相对最低（-2.22%）",
+  "price_peak_dow": "周一 相对最高（+0.44%）",
+  "price_trough_dow": "周五 相对最低（-1.17%）",
   "daily_high_time": "日高点最常出现在 03:00（4 天）",
   "daily_low_time": "日低点最常出现在 12:00（4 天）",
   "weekly_high_time": "周高点最常出现在周一（3 周）",
